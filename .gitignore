@@ -1,0 +1,19 @@
+# Ignorera allt i wp-content ...
+/*
+
+# ... utom detta
+!.gitignore
+!README.md
+!themes/
+!plugins/
+
+# I themes och plugins: bara egna mappar
+themes/*
+!themes/naprapaten/
+plugins/*
+!plugins/naprapaten-core/
+
+# Byggfiler och systemfiler
+node_modules/
+.DS_Store
+Thumbs.db
